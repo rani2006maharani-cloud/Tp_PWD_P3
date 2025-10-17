@@ -1,0 +1,109 @@
+header{
+    color: rgb(0, 0, 0);
+}
+header h1{
+    text-align: center;
+}
+.hed{
+    color: palevioletred;
+    text-align: center;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    background-color: palevioletred;
+    color: aliceblue;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li a{
+    display: block;
+    text-decoration: none;
+    color: aliceblue;
+    text-transform: uppercase;
+    padding: 0 25px;
+    line-height: 50px;
+}
+
+nav li a:hover{
+    
+    background-color: aliceblue;
+    color:palevioletred;
+}
+
+
+/* PROFIL */
+section{
+    display: grid;
+    grid-template-columns: 2fr 1fr ;
+    gap: 25px;
+    padding: 40px;
+    background-color: pink;
+  
+}
+.pp{
+    border-radius: 50px;
+}
+
+article{
+  color: rgb(255, 255, 255);
+  padding: 25px;
+  border: 1px solid #fff;
+}
+aside{
+  color: rgb(255, 255, 255);
+  padding: 25px;
+  border: 1px solid #fff;
+}
+.a2{
+    color: rgb(43, 226, 174);
+}
+.a3{
+    color: rgb(237, 118, 161);
+}
+.a1{
+    color: rgb(221, 255, 0);
+}
+
+/* HOME */
+.imgHome{
+  display: block;
+  margin: 0 auto;
+  width: 500px;
+  height: 350px;
+  border-radius: 50px;
+}
+.paragraf1{
+    color: black;
+
+}
+.paragraf2{
+    color: blueviolet;
+}
+.paragraf3{
+    color: aquamarine;
+}
+.paragraf4{
+    color: antiquewhite;
+}
+/* FOOTER */
+footer{
+    text-align: center;
+    font-size: 20px;
+    color: aliceblue;
+    padding: 0;
+    margin: 0;
+    background-color: palevioletred;
+    height: 50px;
+    width: 100%;
+    line-height: 50px;
+
+}
+
+/* FORM KONTAK */
